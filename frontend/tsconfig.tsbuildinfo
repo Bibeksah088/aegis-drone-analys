@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/analystchattab.tsx","./src/components/experimentsarchtab.tsx","./src/components/frameindextab.tsx","./src/components/missioncontroltab.tsx","./src/components/simulatoruploadtab.tsx","./src/components/tacticalviewport.tsx","./src/components/telemetrysparklines.tsx"],"version":"5.6.3"}
