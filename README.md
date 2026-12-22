@@ -32,9 +32,11 @@ $env:PYTHONPATH="."; .\.venv\Scripts\python.exe scripts\generate_report.py
 ```
 
 ## Deploy Live (Recommended Free Options)
-1. **Hugging Face Spaces (Docker SDK — Zero Sleep for Demo)**
+1. **Streamlit Community Cloud (1-Click GitHub Deploy)**
+   - Connect `Bibeksah088/aegis-drone-analys` -> set **Main file path** to `streamlit_app.py` -> Deploy!
+2. **Hugging Face Spaces (Docker SDK — React + FastAPI)**
    - Create a new Space -> Select **Docker** (Blank).
    - Push this folder (or upload files excluding `.venv/`, `frontend/node_modules/`, `data/`).
    - The included `Dockerfile` builds `frontend/dist` and serves FastAPI + SPA on port `7860` automatically.
-2. **Render.com / Railway (Docker Web Service)**
+3. **Render.com / Railway (Docker Web Service)**
    - Connect a GitHub repo containing this project -> Choose **Docker** runtime -> Deploy (`PORT` env var is handled automatically by `Dockerfile`).
